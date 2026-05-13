@@ -10,7 +10,7 @@
 ### 👀 Sobre mim:
 
 - 🎯 Focado em desenvolvimento FullStack
-- 🔪 Mato todas as linguagens de programação de tão bom que sou nelas
+- 🔪 Mato todas as linguagens de programação
 - 🌪️ Sou animador no Blender
 - 🐦‍🔥 Sou Dono do The Deep Silence
 
